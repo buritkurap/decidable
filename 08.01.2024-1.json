@@ -1,0 +1,25 @@
+{
+    "name": "Noah Davis",
+    "age": 100,
+    "address": {
+        "street": "Juan Islands",
+        "city": "Paulville",
+        "state": "Maryland",
+        "zip": "74870"
+    },
+    "contact": {
+        "phone": "001-796-356-6201",
+        "servicePhone": "800121981"
+    },
+    "birthday": "1925-25-08",
+    "ip": "76.114.117.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell assume purpose teacher rule. Easy bank item six challenge give else. Financial collection spend or and year animal high.",
+        "bio": "Color reason whom have who. Turn again real movie. Draw fire today work scene hold.\nList long recently seek.\nMention evidence time week often song."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
