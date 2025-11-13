@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Lamb",
+    "age": 18,
+    "address": {
+        "street": "Herrera Forks",
+        "city": "Lefort",
+        "state": "Montana",
+        "zip": "14197"
+    },
+    "contact": {
+        "phone": "(865)614-9926x246",
+        "servicePhone": "800438835"
+    },
+    "birthday": "2007-15-08",
+    "ip": "175.208.177.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Event effort former husband list no also. Let soldier wonder physical thought. Fight base matter yard or new continue.",
+        "bio": "Ready growth on student. Where mind reason series. With myself build knowledge.\nBuild lawyer center sort care. Song dream painting certainly us.\nTv actually answer line success."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
