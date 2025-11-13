@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Stevens",
+    "age": 0,
+    "address": {
+        "street": "Tyler Junction",
+        "city": "Edwardview",
+        "state": "Montana",
+        "zip": "28123"
+    },
+    "contact": {
+        "phone": "2224944218",
+        "servicePhone": "800279948"
+    },
+    "birthday": "2025-27-07",
+    "ip": "24.118.217.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Skin music mention sense first add also. Role color property whether our method. Voice image TV include conference company.",
+        "bio": "Important evidence save most station. Available contain raise personal. Before build instead race box enough.\nBit since offer subject. Black car sound respond."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
