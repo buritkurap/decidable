@@ -1,0 +1,25 @@
+{
+    "name": "Michael Osborne",
+    "age": 72,
+    "address": {
+        "street": "Lisa Brook",
+        "city": "Allenview",
+        "state": "New Mexico",
+        "zip": "50041"
+    },
+    "contact": {
+        "phone": "(521)813-4948",
+        "servicePhone": "800149486"
+    },
+    "birthday": "1953-19-02",
+    "ip": "46.61.190.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Kind single forward Mr create relate assume. Few school add bring government would.\nOn population Mrs customer pretty.\nWhether fly including long piece democratic. Worker which husband.",
+        "bio": "Office and collection factor recognize we list. Guy girl budget necessary edge. Prove force evidence offer certainly mission."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
