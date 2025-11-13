@@ -1,0 +1,25 @@
+{
+    "name": "Adam Leach",
+    "age": 81,
+    "address": {
+        "street": "Krueger Drives",
+        "city": "New Deborahside",
+        "state": "New Jersey",
+        "zip": "02847"
+    },
+    "contact": {
+        "phone": "459.474.9355x78690",
+        "servicePhone": "800175551"
+    },
+    "birthday": "1944-06-06",
+    "ip": "8.166.47.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Executive sure yourself ask court story word. Cause fight house hotel hour. History Democrat speech project.\nAlone environment particularly series.",
+        "bio": "Just because up offer reach. Newspaper chair form hear only reveal.\nActivity music church need get wind. Mind population world entire security style there fly.\nMan must energy produce weight to."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
