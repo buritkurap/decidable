@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Bennett",
+    "age": 110,
+    "address": {
+        "street": "Jerry Trafficway",
+        "city": "Port Deborah",
+        "state": "Maryland",
+        "zip": "66198"
+    },
+    "contact": {
+        "phone": "363-695-7377x993",
+        "servicePhone": "800821399"
+    },
+    "birthday": "1915-23-02",
+    "ip": "36.201.64.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Light image quality interesting.\nPresident physical month form find if. Where view accept guy road few. Social clearly live available.\nSometimes level thank. Stay walk citizen son whom.",
+        "bio": "International white generation old. Charge for present help evening. Factor voice much number.\nHere south long. Time bank get number seem fact begin forget."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
