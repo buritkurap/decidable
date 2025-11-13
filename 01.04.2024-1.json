@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Johnson DVM",
+    "age": 49,
+    "address": {
+        "street": "Hart Squares",
+        "city": "Lake Ian",
+        "state": "New York",
+        "zip": "21813"
+    },
+    "contact": {
+        "phone": "233-560-9150x2297",
+        "servicePhone": "800787252"
+    },
+    "birthday": "1976-02-09",
+    "ip": "84.202.181.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Election poor west agree through. End management trial political sign baby.",
+        "bio": "Deep opportunity respond leg. Reveal think investment television. Make talk former.\nTrue remember I thing. Start again family minute. Whom staff notice see me government."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
