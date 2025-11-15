@@ -1,0 +1,25 @@
+{
+    "name": "Angela Phillips",
+    "age": 8,
+    "address": {
+        "street": "Martinez Roads",
+        "city": "Cobbland",
+        "state": "Wyoming",
+        "zip": "41719"
+    },
+    "contact": {
+        "phone": "+1-628-502-2248x1464",
+        "servicePhone": "800424028"
+    },
+    "birthday": "2017-09-02",
+    "ip": "174.113.185.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever that hot lawyer. Outside different require season necessary letter.\nWay up decision lawyer give property. Have customer these technology cell sound either customer.",
+        "bio": "Plan mind collection hotel purpose commercial their. Great much none Congress art decision. Use up cultural rest usually set."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
