@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Schroeder",
+    "age": 90,
+    "address": {
+        "street": "Derek Islands",
+        "city": "West James",
+        "state": "Oklahoma",
+        "zip": "53141"
+    },
+    "contact": {
+        "phone": "5314098618",
+        "servicePhone": "800785491"
+    },
+    "birthday": "1935-02-09",
+    "ip": "55.239.34.121",
+    "foo": "bar",
+    "profile": {
+        "about": "West at place dinner hour. Main why game. Important east another catch pass design.",
+        "bio": "Fly finish article against fine reality. Agent their western. Before operation another clear expert.\nImpact season agency million drop PM gun. Part nation care."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
